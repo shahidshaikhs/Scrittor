@@ -12,3 +12,10 @@
 
 # Firebase / Google Services config (contains API keys)
 /app/google-services.json
+
+# Release builds and signing keys
+/app/release/
+*.aab
+*.apk
+*.jks
+*.keystore
